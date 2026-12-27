@@ -1,0 +1,28 @@
+\# Changelog
+
+
+
+\## \[1.0.0] - 2026-12-27
+
+
+
+\### Added
+
+\- Add DVD search by title.
+
+\- Add cart printing functionality.
+
+\- Add discount calculation.
+
+\- Add cart limit of 20 DVDs.
+
+
+
+\### Fixed
+
+\- Handle empty cart.
+
+\- Fix discount calculation and validate discount percentage.
+
+\- Fix cart limit off-by-one error.
+
