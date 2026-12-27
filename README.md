@@ -1,3 +1,6 @@
 # IT3180 AIMS-mini
 
 Dự án thực hành Git và GitHub – Lab 01.
+
+Project status: Version B
+
