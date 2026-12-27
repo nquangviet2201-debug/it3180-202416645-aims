@@ -1,10 +1,20 @@
 \# Changelog
 
+
+
 \## \[Unreleased]
+
+
+
+\## \[1.1.0] - 2026-12-27
+
+
 
 \### Added
 
 \- Add cart sorting by title and cost.
+
+\- Add DVD search by category.
 
 
 
