@@ -9,5 +9,9 @@ class Cart:
         return sum(dvd.get_price() for dvd in self.items)
 
     def print_cart(self):
+        if not self.items:
+            print("The cart is empty")
+            return
+
         for item in self.items:
             print(f"{item.title} - {item.get_price():.2f} $")
