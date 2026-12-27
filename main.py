@@ -1,5 +1,5 @@
-from dvd import DVD
-from cart import Cart
+from aims.dvd import DVD
+from aims.cart import Cart
 
 cart = Cart()
 
