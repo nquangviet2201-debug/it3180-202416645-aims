@@ -3,8 +3,7 @@ class Cart:
         self.items = []
 
     def add_dvd(self, dvd):
-        if len(self.items) < 20:
-            self.items.append(dvd)
+        self.items.append(dvd)
 
     def total_cost(self):
         return sum(dvd.get_price() for dvd in self.items)
