@@ -2,5 +2,4 @@
 
 Dự án thực hành Git và GitHub – Lab 01.
 
-Project status: Version B
-
+Project status: Version A and Version B
