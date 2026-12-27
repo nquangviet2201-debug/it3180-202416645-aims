@@ -22,3 +22,8 @@ class Cart:
 
         for item in self.items:
             print(f"{item.title} - {item.get_price():.2f} $")
+    def sort_by_title(self):
+        self.items.sort(key=lambda dvd: dvd.title.lower())
+
+    def sort_by_cost(self):
+        self.items.sort(key=lambda dvd: dvd.get_price())

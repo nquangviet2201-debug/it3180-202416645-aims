@@ -23,3 +23,25 @@ class TestCartLimit(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+class TestCartSort(unittest.TestCase):
+    def test_sort_by_title(self):
+        cart = Cart()
+        cart.add_dvd(DVD("Titanic", 20))
+        cart.add_dvd(DVD("Avatar", 30))
+        cart.add_dvd(DVD("Batman", 10))
+
+        cart.sort_by_title()
+
+        titles = [dvd.title for dvd in cart.items]
+        self.assertEqual(titles, ["Avatar", "Batman", "Titanic"])
+
+    def test_sort_by_cost(self):
+        cart = Cart()
+        cart.add_dvd(DVD("Titanic", 20))
+        cart.add_dvd(DVD("Avatar", 30))
+        cart.add_dvd(DVD("Batman", 10))
+
+        cart.sort_by_cost()
+
+        prices = [dvd.get_price() for dvd in cart.items]
+        self.assertEqual(prices, [10, 20, 30])
