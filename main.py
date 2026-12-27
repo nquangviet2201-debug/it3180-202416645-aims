@@ -8,3 +8,5 @@ cart.add_dvd(DVD("DVD 2", 24.95))
 cart.add_dvd(DVD("DVD 3", 18.95))
 
 print(f"Total cost: {cart.total_cost():.2f} $")
+
+cart.print_cart()

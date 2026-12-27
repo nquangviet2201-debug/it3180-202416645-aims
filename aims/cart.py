@@ -7,3 +7,7 @@ class Cart:
 
     def total_cost(self):
         return sum(dvd.get_price() for dvd in self.items)
+
+    def print_cart(self):
+        for item in self.items:
+            print(f"{item.title} - {item.get_price():.2f} $")
