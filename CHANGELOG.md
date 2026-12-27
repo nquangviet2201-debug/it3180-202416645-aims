@@ -1,5 +1,11 @@
 \# Changelog
 
+\## \[Unreleased]
+
+\### Added
+
+\- Add cart sorting by title and cost.
+
 
 
 \## \[1.0.0] - 2026-12-27
